@@ -1,0 +1,947 @@
+ClawGo FAQ & Help Center
+Skip to content
+Home
+Products
+Subscription
+Technology
+News
+Support
+ClawGo
+Products
+Subscription
+Technology
+News
+Support
+More
+Account
+Other sign in options
+Sign in
+Orders
+Profile
+Account
+Other sign in options
+Sign in
+Orders
+Profile
+Total items in cart: 0
+0
+Getting Started
+What is ClawGo?
+ClawGo is a plug-and-play AI device powered by OpenClaw, designed to work out of the box with no setup or maintenance. It turns a complex AI system into an always-on assistant you can use instantly.
+Is ClawGo the same as OpenClaw?
+No. OpenClaw is a framework for building AI agents, while ClawGo is a finished product built on top of it. ClawGo adds a ready-to-use system, built-in voice and camera interaction, and removes the need for setup or ongoing management.
+How does ClawGo differ from ChatGPT?
+ChatGPT is designed for conversations — you ask, it responds.
+ClawGo is a dedicated device that is designed for action — it can run continuously, handle tasks over time, and interact through voice and camera as a real-world assistant.
+Can ClawGo work without a computer?
+Yes. ClawGo is a standalone device and does not rely on a laptop or desktop to operate.
+What can I do with ClawGo?
+Natural Dialogue
+Interact with ClawGo via voice (real-time transcription) or text, just like chatting with a human assistant for instant answers or brainstorming.
+Multimodal Vision
+Use the built-in camera to capture photos or videos and let AI identify objects, translate signs, summarize documents, or explain the scene in front of you.
+Document Intelligence
+Upload and process formal files such as PDFs or Word documents for deep analysis, core summaries, or specific data extraction.
+Proactive Assistance
+ClawGo is more than reactive; it actively pushes schedule reminders, task completion notifications, and daily information briefings based on your needs.
+Physical Shortcuts (Joystick)
+Use the physical Joystick for eye-free operation: a single click starts voice typing, and a double click quickly opens the camera.
+Personal Asset Archiving
+Easily archive images, videos, and other important documents from your chats into "Local Files" for quick secondary access, management, or export.
+How to make ClawGo part of my daily routine?
+Integrating ClawGo into your life is about letting it handle the "how" so you can focus on the "what" Here’s a typical daily flow:
+Morning Briefings
+Start your day by checking Active Push notifications. Let ClawGo give you a summary of your schedule, reminders, and important information updates so you’re prepared before you even pick up your phone.
+Seamless Idea Capture
+Throughout the day, use voice-type a thought or double-click to snap a photo of something interesting. It's the fastest way to "save" real-world info into your AI's memory.
+Focus-Mode Productivity
+When working, transfer long PDFs or documents to ClawGo. Let it analyze and summarize these materials in the background, keeping your main screen clutter-free and your mind focused on execution.
+Active Reminders
+Don’t just set alarms; give ClawGo "missions." Tell it to remind you of specific tasks or follow up on certain information. Let its Active Touch principle keep you on track without you needing to manually check a list.
+Daily Review & Archiving
+Before ending your day, visit Local Files to review the images, videos, and summaries you’ve archived. It's your personal knowledge base, organized and ready for you whenever you need it.
+How can I talk to ClawGo more effectively?
+Talking to ClawGo is different from using traditional software. Follow these principles for the best experience:
+Focus on Goals, Not Skills
+You don't need to know which "skill" to use. Simply describe your goal (e.g., "Help me organize these notes" instead of "Use the document tool"). ClawGo's AI will handle the underlying logic.
+Be Descriptive
+The more context you provide in your natural language, the better the AI understands. Treat it like a human assistant.
+Iterate Through Dialogue
+If the first response isn't perfect, don't give up—just talk back! Ask for adjustments or clarifications. The "soul" of ClawGo resides in its ability to refine its understanding through ongoing conversation.
+Subscription
+Why is there a subscription fee after the trial?
+ClawGo depends on ongoing AI model access, infrastructure, and system updates. The subscription ensures the system continues to run reliably and improves over time.
+Will my credits stay if I switch accounts on a device?
+Yes, your credits belong to your account! Since credits are account-based, the balance you see on your ClawGo device will always reflect your account currently signed in. If you unlink an  account on a device and sign into another account, the device will simply show the credits available for that specific account.
+Can I share my account's credits across my devices?
+Yes. Credits are account-based and shared across all devices linked to your account. Any interaction on one device will deduct from your total account balance, ensuring a seamless experience across your entire ClawGo ecosystem.
+What happens if I run out of credits?
+To keep the conversation going, ClawGo requires a positive credit balance. If the credits become negative, you won't be able to send or receive messages. You can always check your remaining balance and your current plan under the Credit page on your device.
+How to add credits to my account?
+You can add credits from official website. Go to
+clawgo.com
+, click the Subscription, and click Top-Up. From there, you can choose the credit pack that fits your needs. You can also upgrade your subscription plan if you want more credits included every month.
+Account
+Can I switch customer accounts?
+Currently, switching accounts directly on the ClawGo device is not supported. If you need to change the account associated with your device, please contact our support team via email at support@clawgo.com, and we will assist you with a manual process.
+Can I use the same account on more than one device?
+No. Currently, each ClawGo account can only be linked to one dedicated device. To ensure the best personalized AI experience and data security, we maintain a 1-to-1 relationship between your account and your hardware.
+Can I unlink my account from this device?
+Unlinking your account cannot be performed directly through the device interface at this time. For security reasons and to ensure your data is handled correctly, please contact our support team at support@clawgo.com to assist you with the unlinking process.
+Device & Controls
+What can Joystick do?
+The joystick is a shortcut for quick actions on ClawGo. By default, press once to start voice typing and press again to stop, or press twice to quickly open the camera. It’s designed to help you access common actions faster without going through extra steps.
+Can I change what the Joystick does?
+The joystick shortcuts are currently set by default and can’t be customized at this time. You can use the preset actions to quickly start voice typing or open the camera. If customization becomes available in the future, the relevant settings will be introduced in a system update.
+Why did the Joystick trigger the wrong action?
+If the joystick triggered a different action than expected, it was likely caused by the press count or timing being recognized differently, or by an accidental press while handling the device. Try pressing the joystick with a clear, steady rhythm and avoid unintended contact during use.
+Data & Privacy
+What happens to my data if I switch accounts?
+Switching accounts changes the AI's cloud identity but keeps the device's local history. Your past chats and files will remain on the device. To remove this local data, you must manually perform a "Reset ClawGo" in the Settings menu.
+What happens to my data if I reset the device?
+Performing a "Reset ClawGo" clears all localized records from the hardware, including chat history, settings, and files stored in the device's memory. However, as long as your account is not deleted or switched, your Cloud Data remains intact. Your AI "remembers" your past interactions in its cloud memory, though these previous records will no longer be visible on the device screen.
+How-tos
+Get better results from ClawGo
+Fix it when ClawGo gets it wrong
+When and how should I use Backup & Restort?
+How to Connect Google Workspace to ClawGo
+How to Connect Discord to ClawGo
+Slack Bot Setup - User Friendly Guide
+WhatsApp Connection Setup - User Friendly Guide
+Microsoft Outlook OAuth Setup - User Friendly Guide
+Support
+What if I can’t find my answer here?
+If you can’t find your answer here, please contact us at support@clawgo.com and we’ll be happy to help.
+When and how should I use Backup & Restort?
+What is Backup & Restore?
+A backup
+is a saved copy of your OpenClaw agent’s previous state, including its setup, configuration, and working status.
+Restore
+means returning your OpenClaw agent to one of those saved backup versions.
+Backup & Restore
+helps you recover your OpenClaw agent when recent changes cause unexpected behavior, so you can go back to an earlier working state instead of setting everything up again from scratch.
+When and why should I use Restore Backup?
+Use Restore Backup when your OpenClaw agent worked better before, or when recent changes caused unexpected behavior.
+You may want to restore a backup when:
+OpenClaw’s behavior changed after recent setup or configuration changes.
+A skill, workflow, or agent setting no longer works as expected.
+You want to return to a previous working version of your OpenClaw agent.
+How do I create or restore a backup?
+Restoring a backup will roll OpenClaw back to the selected backup version.
+Option 1:
+From the Chat page
+Step 1
+On the Chat page, tap the icon in the upper-right corner to open Backup & Restore.
+→
+Step 2
+To create a new backup, tap New Backup.
+→
+Step 3
+To restore an existing backup, choose the backup version you want to restore.
+→
+Step 4
+Confirm and wait for the process to complete.
+Option 2:
+From Settings
+Step 1
+Tap the Menu icon in the upper-left corner.
+→
+Step 2
+Go to Settings.
+→
+Step 3
+Select Backup & Restore.
+→
+Step 4
+To create a new backup, tap New Backup.
+Step 5
+To restore an existing backup, choose the backup version you want to restore.
+→
+Step 6
+Confirm and wait for the process to complete.
+What is Reset OpenClaw?
+Reset OpenClaw
+removes the current OpenClaw agent from this ClawGo device and returns the OpenClaw environment on this device to its initial state.
+It clears the local OpenClaw setup, configuration, and running state, so you can start over with OpenClaw on this device.
+When and why should I reset OpenClaw?
+Use
+Reset OpenClaw
+when you want to set up OpenClaw again from the beginning, or when the current OpenClaw agent is no longer usable.
+You may want to reset OpenClaw when:
+You want to set up OpenClaw again from the beginning.
+The current OpenClaw agent is no longer usable.
+You are troubleshooting OpenClaw and restoring a backup does not solve the issue.
+This may happen for several reasons.
+For example, OpenClaw may behave unexpectedly after switching to a new model, installing or updating certain skills, or accumulating too many local configurations, files, memories, or temporary states over time. In these cases, resetting OpenClaw can help clear the current local setup and give you a clean starting point.
+How do I reset OpenClaw?
+Reset OpenClaw removes the OpenClaw agent from this device and clears the local OpenClaw configuration and running state.
+Option 1:
+From the Chat page
+Step 1
+On the Chat page, tap the icon in the upper-right corner to open Backup & Restore.
+→
+Step 2
+Tap Reset OpenClaw at the bottom of the page.
+→
+Step 3
+Confirm and wait for the reset to complete.
+Option 2:
+From Settings
+Step 1
+Tap the Menu icon in the upper-left corner.
+→
+Step 2
+Go to Settings.
+→
+Step 3
+Select Backup & Restore.
+Step 4
+Tap Reset OpenClaw at the bottom of the page.
+→
+Step 5
+Confirm and wait for the reset to complete.
+When may backup fail?
+Backup may fail when your ClawGo cloud disk has used more than
+25GB
+of storage.
+This does not always mean backup will fail, but once your cloud storage becomes too large, there is a higher chance that backup operations may not complete successfully.
+What should I do if backup fails because of cloud storage?
+First, try cleaning up unnecessary files.
+You can tell OpenClaw:
+“List my files.”
+OpenClaw can help you review what files are stored, and you can work with ClawGo to remove content you no longer need, such as photos, videos, documents, or other large files.
+This is the recommended first step before resetting anything.
+What if my cloud storage is already full?
+If your cloud storage is full and cleaning up files does not solve the issue, you may choose to reset OpenClaw.
+Reset OpenClaw will restore OpenClaw to its factory state. This means OpenClaw will lose its current memories, configurations, and working context.
+Use this only when you want to start over with OpenClaw, or when backup and cleanup no longer solve the issue.
+Will my local files still remain after resetting OpenClaw?
+If you reset
+OpenClaw only
+and do
+not
+reset the ClawGo device itself, files previously saved locally on your device will still remain there.
+However, OpenClaw will no longer have the corresponding memory or context about those files.
+IMPORTANT: If you also reset the ClawGo device, your local files and local chat history will be cleared from the device. This follows the same logic as the original Reset OpenClaw / Reset Device explanation: resetting OpenClaw clears the OpenClaw agent state, while resetting the device clears local chat history and files.
+<IMPORTANT />
+After you reset OpenClaw, your local chat history may still remain on the device. However, OpenClaw will no longer have the corresponding memory or context behind those previous chats.
+If it feels confusing to keep old chat records after resetting OpenClaw, you can fully reset the ClawGo device after reset OpenClaw. Go to
+Settings → My Device → Reset Device
+to restore ClawGo to factory settings. This will clear all local chat history and files from the device.
+How to Connect Google Workspace to ClawGo
+What Is This For?
+Connect your personal Google account (Drive, Gmail, Calendar, etc.) to ClawGo AI Assistant so it can help you manage files, emails, and schedules. Takes about 10 minutes to complete.
+What You'll Need
+Computer/Laptop — to do the setup
+A skill, workflow, or agent setting no longer works as expected.
+You want to return to a previous working version of your OpenClaw agent.
+The Simple Step-by-Step Process
+Step 1:Create a "Project" in Google
+Do this on your computer/Laptop：
+1、Go to:
+https://console.cloud.google.com/
+2、Click "Select a Project" in the top-left corner
+3、Click "New Project" in the top-right corner
+4、Name it as "My Assistant" → Create
+Step 2: Turn ON 5 Service "Switches"
+In this step, you will turn on the 5 Google services that ClawGo needs before it can help you work with your files, emails, calendar events, spreadsheets, and documents.
+Do this on your computer/Laptop：
+Visit each link below and click
+“Enable”
+on the page.
+1、Google Drive API — Manage files
+https://console.developers.google.com/apis/api/drive.googleapis.com
+1、Google Drive API — Manage files
+https://console.developers.google.com/apis/api/drive.googleapis.com
+2、Gmail API — View and send emails
+https://console.developers.google.com/apis/api/gmail.googleapis.com
+2、Gmail API — View and send emails
+https://console.developers.google.com/apis/api/gmail.googleapis.com
+3、Google Calendar API — View and create events
+https://console.developers.google.com/apis/api/calendar-json.googleapis.com
+3、Google Calendar API — View and create events
+https://console.developers.google.com/apis/api/calendar-json.googleapis.com
+4、Google Sheets API — Edit spreadsheets
+https://console.developers.google.com/apis/api/sheets.googleapis.com
+4、Google Sheets API — Edit spreadsheets
+https://console.developers.google.com/apis/api/sheets.googleapis.com
+5、Google Docs API — Read and write documents
+https://console.developers.google.com/apis/api/docs.googleapis.com
+5、Google Docs API — Read and write documents
+https://console.developers.google.com/apis/api/docs.googleapis.com
+Step 3: Create OAuth Client (PC)
+In this step, you’ll create the OAuth client that allows ClawGo to securely connect to your Google account. All actions in this step should be completed on your computer or laptop.
+3a. Configure Consent Screen
+1、Go to:
+https://console.cloud.google.com/apis/credentials
+2、Click "Create Credentials" → "OAuth client ID"
+3、Click "Configure consent screen" to get started
+App Information:
+· App name: "My Assistant"
+· User support email: Your email
+Audience:
+· User Type: "External"
+Contact Information:
+· Email Address: Your email
+Finish:
+· Check the box to agree to the Google API Services User Data Policy.
+·Click "Create" to finish Step 3a
+3b. Add Test User
+1、Go to:
+https://console.cloud.google.com/auth/audience
+Find "Test Users"
+· Click "Add Users"
+Add YOUR Google email
+Click: "Save" to finish Step 3b
+3c. Create OAuth Client
+1、Go to:
+https://console.cloud.google.com/apis/credentials
+Click "Create Credentials" → "OAuth client ID" to get started:
+Application type: "Web application"
+Do NOT select "Desktop app" — it only allows localhost
+Name: "My Assistant Web"
+Under "Authorized redirect URIs", click "Add URI"
+Enter:
+https://api.clawgo.com/oauth_callback
+Click "Create" to finish Step 3c
+3d. Download client_secret.json
+1、Once you click "Create" in Step 3c, a popup appears confirming creation
+2、Click "Download JSON" in the popup
+3、Save the file as client_secret.json to your Downloads folder
+4、Keep this file handy — you'll upload it in the next step.
+Important note
+: Don't worry if you can't read the file content — just save it. You'll use it in the next step!
+Step 4: Convert Your Access Card into a QR Code Picture
+This step is to securely transfer your Google access credentials to ClawGo so it can complete the connection setup.
+4a. Upload file to website on your computer/Laptop：
+1、Go to:
+https://api.clawgo.com/oauth_qrcode
+1、Drag & drop your downloaded JSON file
+2、Website automatically generates a QR code
+4b. Take a photo with ClawGo
+1、Once you click "Create" in Step 3c, a popup appears confirming creation
+2、Click "Download JSON" in the popup
+3、Save the file as client_secret.json to your Downloads folder
+4、Keep this file handy — you'll upload it in the next step.
+Important note
+: Don't worry if you can't read the file content — just save it. You'll use it in the next step!
+Step 5: ClawGo Generates a "Login-Specific QR Code"
+Don't worry! ClawGo handles this for you!
+What ClawGo does behind the scenes:
+Extract Client ID and Secret from your photo
+Generate a new QR code
+(this time linking directly to Google login page)
+Save to ClawGo's workspace and tell you the path
+If the ClawGo said it couldn't decode the qr code, please send it to chat:
+install this tool to analyze the qr code: pyzbar
+You'll see: A new QR code image at the end of chat
+Step 6: Scan QR Code, Authorize ClawGo's Access
+This step is to sign in with the same Google account and give ClawGo permission to access the Google services you enabled earlier.
+Do this on your phone:
+App Information:
+App name: "My Assistant"
+User support email: Your email
+Google login page pops up
+· Select the same Google account you used in the previous steps.
+If you see warning saying "Google hasn't verified this app":
+This is normal! The project is still in testing phase
+Click "Continue" to authorize.
+Click "Select all" → "Continue" to grant ClawGo permission to access
+Step 7: Send the Authorization Code QR to ClawGo
+Do this on ClawGo:
+After you click "Allow", you’ll be redirected to a ClawGo page that displays a QR code containing yourauthorization code.
+Take a clear photo of the QR code with ClawGo.
+Send the photo in the chat.
+After receiving the photo, ClawGo will:
+Extract the authorization code from the QR code.
+Exchange it for access tokens.
+Save the credentials securely.
+Test the connection.
+Step 8: Test That Everything Works
+Congrats! You are all done!
+Let's verify everything works! Choose what you'd like to test:
+Options:
+Create a Google Doc on any topic.
+Send a short test email to an email address you provide.
+Add a test event to my Google Calendar.
+Troubleshooting Tips
+Problem
+Cause
+Solution
+"Invalid Client Secret"
+QR Code Photo Was Blurry/Partial
+Retake A Clearer Photo, Or Send The Original JSON File Directly
+"Access Blocked"
+Forgot To Add Yourself As Test User
+Go Back To Step 3, Add Your Email In Google Cloud Console
+"QR Code Won't Scan"
+Screen Glare/Wrong Distance
+Brighten Screen, Change Angle, Try From Farther Away
+Quick Tips
+No need to memorize any codes
+— ClawGo will remind you when copying is needed
+QR codes are more secure than typing
+— no worries about mistyping letters/numbers
+Interrupted midway?
+— Go back to previous step without affecting earlier settings
+Any doubts?
+— Just ask! Tell ClawGo which step you're on and what error you're seeing
+Still can't connect?
+— Still can’t connect? Send an email to
+support@clawgo.com
+with a brief description of the issue, and we’ll help you troubleshoot.
+Get better results from ClawGo
+How to talk to ClawGo, ask better questions, give useful context, and help AI understand you.
+The simple rule: talk to ClawGo like a capable personal assistant, a real person. Tell it what you want, why you need it, and what the final answer should look like.
+Start with your goal, not the feature
+You do not need to know which skill, tool, or function to use. Describe the outcome you want, and let ClawGo handle the rest.
+Less effective
+Better
+Use the document tool on this PDF.
+Read this PDF and summarize the key conclusions and action items.
+Open image recognition.
+Look at this photo and tell me what it is, what it means and anything I should notice.
+Troubleshooting Tips
+ClawGo gives better answers when it understands the situation. Useful context includes the audience, purpose, tone, key details, constraints, and what you care about most.
+Less effective
+Better
+Write an email.
+Write a short, polite email to my client asking to move our meeting from Monday to Wednesday because of a scheduling conflict.
+Summarize this document.
+Summarize this document in 5 bullet points. Focus only on key decisions, deadlines, and things I need to do.
+What You'll Need
+Use A Table To Compare These Two Options
+Give Me A 3-Step Plan.
+Turn This Into A Checklist.
+Start With The Conclusion, Then Explain Why.
+Explain This In Simple Language For A Beginner.
+Rewrite This In A Friendly But Professional Tone.
+Add A Short Instruction When Sending Images, Files, Or Recordings
+When You Attach Something, Tell ClawGo What To Do With It. A File Or Photo Plus One Clear Sentence Is Usually Enough.
+This Is A Contract. Find The Risks And Important Clauses.
+This Is A Product Photo. Identify What It Is And Explain How To Use It.
+This Is A Meeting Recording. Turn It Into Meeting Notes And Action Items.
+This Is A PDF. Summarize It For Someone Who Is Not Technical.
+Improve The Answer Through Follow-Up
+You Do Not Need To Get The Perfect Result In One Message. If The Answer Is Close But Not Right, Tell ClawGo How To Adjust It.
+Make It Shorter.
+Make The Tone Warmer.
+Add Examples.
+Focus Only On The Action Items.
+Turn This Into A Checklist.
+Explain It More Simply.
+Example Flow:
+“Write A Message Asking My Client For An Update.” → “Make It Shorter And Softer.” → “Keep The Meaning, But Make It Sound More Natural.”
+Ask ClawGo To Help When You Are Unsure
+You Do Not Need To Have A Fully Formed Request. ClawGo Can Help You Clarify Your Thinking, Compare Options, And Decide What To Do Next.
+I Am Not Sure How To Start. Ask Me A Few Questions, Then Help Me Make A Plan.
+I Cannot Decide Between These Two Options. Compare Them And Tell Me What Information Is Missing.
+These Notes Are Messy. Organize Them Into A Clear Project Brief.
+I Need To Reply To This Message. Give Me Three Versions: Friendly, Direct, And Formal.
+A simple request template
+When the task matters, use this structure:
+I want to
+[goal]
+The context is
+[background]
+.
+Please focus on
+[important points]
+.
+Format it as
+[output format]
+.
+Use a
+[tone/style]
+tone.
+Example:
+I want to prepare for a client meeting. The client is unhappy about delays. Please focus on key talking points, possible questions, and calm responses. Format it as a checklist. Use a professional tone.
+Quick Examples You Can Say To ClawGo
+Summarize This File And Keep Only Conclusions And Action Items.
+Look At This Image And Tell Me What It Means.
+Make This Message Shorter, Clearer, And More Polite.
+Write A Professional Email To My Client, But Do Not Make It Too Formal.
+Organize These Ideas Into A Clear Plan.
+Compare These Two Choices And Give Me Pros, Cons, Risks, And Your Recommendation.
+Remind Me Tomorrow At 9 AM To Send This File.
+This Explanation Is Too Complex. Explain It Like I Am New To The Topic.
+Remember
+You Do Not Need To Speak In A Technical Way. To Get Better Results, Simply Make These Three Things Clear:
+What You Want To Do.
+What The Context Is.
+What You Want The Result To Look Like.
+The clearer your goal, context, and expected output are, the better ClawGo can understand and help you. As you continue to use and train ClawGo through everyday interactions, it will better understand your habits, preferences, and needs — making it smarter, more personalized, and more helpful over time.
+Fix it when ClawGo gets it wrong
+How to correct AI answers, ask follow-up questions, and guide ClawGo step by step
+ClawGo may not always get everything right on the first try. That is normal. The fastest way to fix an answer is not to start over, but to tell ClawGo what is wrong, what the correct information is, and how you want the answer revised.
+1. Point out what is wrong
+Be specific. ClawGo can improve much faster when it knows exactly which part needs to change.
+Instead of
+Try
+This is wrong.
+The deadline is wrong. The correct deadline is Friday.
+Try again.
+You missed the customer impact. Please add that and rewrite the summary.
+2. Give the correct information
+If ClawGo used the wrong name, date, fact, audience, or context, correct it directly.
+The meeting is on Wednesday, not Monday. Please update the message.
+The audience is a customer, not an internal team. Make it more polished.
+This is about product feedback, not technical support. Please summarize it again with that context.
+3. Ask a clear follow-up
+You do not need to repeat your whole request. Just ask ClawGo to revise the previous answer based on your correction.
+Please try again with this correction.
+Keep the same structure, but fix the inaccurate parts.
+Rewrite it using the correct information.
+Update your previous answer based on what I just said.
+4. Fix complex answers step by step
+For longer tasks, correct one part at a time. This works well for summaries, writing, planning, and document review.
+First, fix the summary.
+Now add the missing action items.
+Next, make the tone more friendly.
+Finally, shorten it to five bullet points.
+5. Ask ClawGo to check itself
+If you are unsure whether the answer is accurate, ask ClawGo to review its own response and state what it is assuming.
+Check your answer again and look for possible mistakes.
+What information are you assuming here?
+Which parts are you unsure about?
+List what you know and what still needs confirmation.
+Useful correction examples
+That is not what I meant. I want a shorter version for a text message.
+The name is incorrect. It should be Alex, not Alice. Please rewrite it.
+You focused too much on the background. Focus on next steps instead.
+This sounds too serious. Make it warmer and more natural.
+The answer is missing the risks. Add a short risk section.
+Please redo this as a checklist.
+Simple correction template
+Step
+What to say
+1. Correct it
+This part is wrong:
+[what is wrong]
+. The correct information is:
+[correct information]
+2. Revise it
+Please redo it as:
+[format, tone, or style]
+Example:
+This part is wrong: the meeting is not on Monday. The correct information is: the meeting is on Wednesday at 2 PM. Please rewrite the message in a polite and concise tone.
+Remember
+ClawGo gets better when you guide it. If the first answer is not right, correct the mistake, add the missing context, and ask it to try again. Over time, ClawGo will better understand how you think, what you prefer, and how to help you more effectively.
+How to Connect Discord to ClawGo
+What Is This For?
+Connect your Discord Account to ClawGo. ClawGo AI Assistant Sn B It Can Help You Send And Receive Discord Messages, Read Messages, Manage Threads, And Access Servers You Add It To. Takes About 10 Minutes To Complete.
+What You'll Need
+Computer/Laptop - To Do The Setup
+ClawGo - Handles All The Technical Parts For You
+The Simple Step-By-Step Process
+Step 1: Create Discord Application (PC)
+Do This On Your Computer/Laptop:
+1. Go to:
+https://discord.com/developers/applications
+2、Click "New Application"
+3、Enter a name for the bot, such as “ClawGo Assistant” (or any name you like).
+4、Click "Create"
+Step 2: Create Bot And Get Token (PC)
+1、Open the left sidebar and click
+Bot
+.
+2、Scroll down to the
+Token
+section and click
+Reset Token
+.
+3、Click
+“Yes, do it!”
+. You may be asked to enter your Discord account password to verify the action. Then Click
+“Submit”
+.
+4、Copy and save this token. You’ll need it in the next steps.
+Step 3: Enable MESSAGE CONTENT INTENT (PC)
+1、 Go To
+https://discord.com/developers/applications
+2、Select your application.
+3、Go to "Bot" tab.
+4、Scroll to "Privileged Gateway Intents".
+5、Enable: Message Content Intent
+6、Click "Save Changes".
+Step 4: Configure Permissions (PC)
+Make Sure Bot Has Proper Permissions:
+1、Go to
+OAuth2
+and scroll down to the
+URL Generator
+section.
+2、Under "Scopes", select: bot
+3、scroll down to "Bot Permissions", select:
+Send Messages
+Read Message History
+Add Reactions
+Manage Threads
+4、Copy the generated URL, then open it in a web browser.
+5、Select your Discord server, click
+Authorize
+, then click
+Authorize.
+6、Send the token you saved earlier to ClawGo. You can use ClawGo to take a photo of the tokenand send the image in the chat. Alternatively, you can take a screenshot of the token, upload it to ClawGo’s local files, and then send it in the chat.
+Step 5: Test The Connection (ClawGo)
+Let's Verify Everything Works!
+Options:
+Send A Message To #general On Discord
+List Servers I'm In
+Show My Recent Discord Messages Just Tell ClawGo What You'd Like To Do!
+Troubleshooting
+"Token Invalid" Or "Authentication Failed"
+Cause:
+The Token May Have Been Split Across Multiple Lines Or Captured In A Blurry Photo.
+Fix:
+Send A Clearer Screenshot With The Full Token Clearly Visible.
+Bot Cannot Read Messages
+Cause:
+MESSAGE CONTENT INTENT
+Is Not Enabled.
+Fix:
+Enable It In The
+Bot
+Settings (See Step 3 Above).
+Bot Cannot Send Messages
+Cause:
+The Bot Does Not Have Permission To Send Messages On The Channel.
+Check The Channel Permissions And Make Sure The Bot Has The
+Send Messages
+Permission Enabled.
+Invite Link Expired
+Cause:
+The Token Was Reset After The Invite Link Was Generated.
+Fix:
+Ask ClawGo To Regenerate The Invite QR Code.
+Revoking Access
+To Remove The Bot:
+Go To
+https://discord.com/developers/applications
+Select Your Application
+Click "Delete Application" (Bottom Of Settings)
+Or Remove From Server:
+Server Settings → Integrations → Bots → Kick
+Need Help?
+If You Get Stuck:
+Tell ClawGo What Error You See (Exact Message)
+Tell ClawGo Which Step You're On
+Tell ClawGo Which Device You're On
+ClawGo Will Help You Troubleshoot
+Slack Bot Setup - User Friendly Guide
+What Is This For?
+Connect your Slack workspace to ClawGo AI Assistant so it can help you stay on top of team communication and collaboration. Once connected, ClawGo can send and receive Slack messages, react to messages, pin or unpin important conversations, and access channels and direct messages to assist with your daily workflow. Takes about 10 minutes to complete.
+What You'll Need
+Computer/Laptop — To Do The Setup
+ClawGo — Handles All The Technical Parts For You
+The Simple Step-By-Step Process
+Step 1: Create Slack App (PC)
+1、Go to:
+https://api.slack.com/apps
+2、Click "Create New App" → "From scratch"
+3、Enter a name for the bot, such as "ClawGo Assistant" (or any name you like).
+4、Pick your workspace from dropdown.
+5、Click "Create app".
+Step 2: Add Permission Scopes (PC)
+1、In "OAuth & Permissions" page (the left sidebar).
+2、Scroll to "Scopes" section.
+3、Click "Add an OAuth Scope".
+4、Add these scopes (search and select each):
+channels:read
+channels:history
+chat:write
+reactions:write
+pins:write
+im:read
+im:history
+If you need more scopes, you can add any that are relevant to your use case.
+Step 3: Install App To Workspace (PC)
+1、After adding scopes, scroll to top of "OAuth & Permissions".
+2、Click "Install To Workspace" button (should be clickable now).
+3、Review permissions.
+4、Click "Allow".
+5、If you add additional scopes in the future, make sure to click "Reinstall To Work Place" for the changes to take effect.
+Step 4: Get The Token (PC)
+1、After installation, the page will reload.
+2、Now you'll see the "Bot User OAuth Token" section.
+1、Token will start with "xoxb-".
+2、Take a screenshot of the full token. Screenshot tip: copy the token and paste it into a text editor for a clean screenshot if needed.
+3、Send the token to ClawGo. You can use ClawGo to take a photo of the token and send the image in the chat. Alternatively, you can take a screenshot of the token, upload it to ClawGo's local files, and then send it in the chat.
+Step 5: Add Bot To Channels (PC)
+By default, bot can only see DMs and channels it's invited to.
+To add to a channel:
+Go to the channel in Slack.
+Type: /invite @ClawGo Assistant
+Bot can now read/send on that channel.
+Step 6: Test The Connection (ClawGo)
+Let's verify everything works!
+Options:
+Send a message to #General (Channel Name) on Slack.
+List channels ClawGo can access.
+Show my recent Slack DMs.
+Just tell ClawGo what you'd like to do!
+Troubleshooting
+"Token Invalid" Or "Authentication Failed"
+Cause: Token got split across lines or blurry photo.
+Fix: Send a clearer screenshot with full token visible.
+Bot Can't Read Messages
+Cause: Bot not added to the channel.
+Fix: Invite bot with /invite @ClawGo Assistant.
+Bot Can't See Message Content
+Cause: Missing scopes.
+Fix: In "OAuth & Permissions", add these scopes:
+channels:read
+chat:write
+reactions:write
+pins:write
+im:read
+im:history
+Then reinstall the app.
+Revoking Access
+To remove the bot::
+Go to
+https://api.slack.com/apps
+Select your app.
+Click "Delete App" (bottom of settings).
+Need Help?
+If you get stuck:
+Tell ClawGo what error you see (exact message).
+Tell ClawGo which step you're on.
+Tell ClawGo which device you're using.
+ClawGo will help you troubleshoot.
+WhatsApp Connection Setup - User Friendly Guide
+What Is This For?
+Connect your WhatsApp account to ClawGo so ClawGo can help you with WhatsApp messages, share photos and documents, access your WhatsApp contacts, and work with individual chats or group chats.
+Takes about 2 minutes to complete.
+What You'll Need
+Phone — iPhone or Android with WhatsApp installed and logged in
+ClawGo — generates a WhatsApp QR code for you to scan
+Stable internet — make sure both your phone and ClawGo are online
+The Simple Step-By-Step Process
+Step 1: Ask ClawGo To Connect WhatsApp
+Do This In Your ClawGo Chat:
+Tell ClawGo: "Connect WhatsApp"
+ClawGo will generate a WhatsApp linking QR code.
+What you should see: the QR code should appear as an actual image in the chat.
+If you don’t see the QR code sent by ClawGo, feel free to give it a little push — just ask ClawGo to send a fresh one!
+Step 2: Open Linked Devices, Scan The QR Code, And Finish Linking
+Do this in your ClawGo chat:
+For iPhone (iOS)
+Open WhatsApp.
+Tap Settings in the bottom-right corner.
+Tap Linked Devices.
+Tap Link A Device.
+Your camera will open for QR code scanning.
+For Android
+Open WhatsApp.
+Tap the three dots in the top-right corner.
+Tap Linked Devices.
+Tap Link A Device.
+Your camera will open for QR code scanning.
+After Scanning:
+WhatsApp will finish linking automatically.
+Once it’s done, ClawGo is ready to use with WhatsApp.
+Important Note:
+WhatsApp QR codes expire quickly, usually after about 30 seconds. If the QR code expires before you scan it, just ask ClawGo to generate a fresh one.
+Step 3: Confirm That The Connection Works
+Congrats! You are all done.
+Let's verify everything works. Choose what you'd like to test:
+Send a test WhatsApp message to a contact.
+Show recent WhatsApp chats.
+Check whether you have new WhatsApp messages.
+Send a photo or document through WhatsApp.
+Troubleshooting Tips
+Problem
+QR Code Expired
+Solution
+QR Code Expired
+Took too long to scan.
+Ask ClawGo for a fresh QR code and scan it right away.
+QR Code Does Not Show As An Image
+The QR image did not render correctly.
+Tell ClawGo immediately.
+Could Not Connect Or QR Scan Failed
+Camera could not read the QR clearly.
+Increase brightness, avoid glare, hold steady, and fill about 30% of the camera frame.
+Cannot Find Linked Devices
+The menu differs by phone type.
+iPhone: Settings > Linked Devices. Android: Three Dots > Linked Devices.
+This Device Is Already Linked
+A previous session is still active.
+In Linked Devices, log out from the old session, then scan again.
+Phone Not Connected After Setup
+Your phone lost internet connection.
+Make sure your phone is online. Re-link if the session stops working.
+Privacy Notes
+When connected, ClawGo can help with WhatsApp actions that are visible through your linked WhatsApp session.
+What ClawGo can access:
+Messages you send and receive
+Your WhatsApp contact names
+Group chats you are in
+Photos and documents you choose to share
+What ClawGo cannot access:
+Anything outside WhatsApp
+Messages after you log out from linked devices
+Content that is not available through your linked WhatsApp session
+To revoke access, open WhatsApp on your phone, go to Linked Devices, select ClawGo or the relevant device session, and tap Log Out.
+Quick Tips
+The only command you need to remember is: "Connect WhatsApp".
+Scan the QR code quickly, because it expires after about 30 seconds.
+If scanning fails, ask for a fresh QR code and try again with better lighting.
+If you get stuck, tell ClawGo the exact error message, which step you are on, and whether you use iPhone or Android.
+Still cannot connect? Send an email to support@clawgo.com with a brief description of the issue, and we will help you troubleshoot.
+Microsoft Outlook OAuth Setup - User Friendly Guide
+What Is Backup & Restore?
+Connect Your Personal Microsoft Outlook Account (Drive, Outlook Email, Calendar, Etc.) To ClawGo AI Assistant So It Can Help You Manage Files, Emails, And Schedules. Takes About 10 Minutes To Complete.
+What You'll Need
+Computer/Laptop (For Browser Setup)
+Phone (For Scanning/Photographing)
+ClawGo (Displays QR Codes, Extracts From Photos)
+The Simple Step-by-Step Process
+Step 1: Go To Azure Portal (PC)
+1. Open browser on your PC, Go to:
+portal.azure.com
+2. This is your Outlook/Hotmail/Office 365 account
+2. This is your Outlook/Hotmail/Office 365 account
+2. This is your Outlook/Hotmail/Office 365 account
+2. This is your Outlook/Hotmail/Office 365 account
+2. This is your Outlook/Hotmail/Office 365 account
+Step 2 : Register an App (PC)
+2a. First-Time Users: Register Azure Services
+1. In Azure Portal, search for "App registrations"
+2. Click "New registration"
+3. Registration will fail on the first attempt. Click "signing up for Azure"
+*If you are not a new user and have already successfully registered, please be redirected to 2b.
+4. Click "try Azure for free"
+5. Fill in required details
+Country/Region
+Phone number (for verification)
+Email address
+Complete the registration
+6. Please close and reopen the website to bind your security info
+7. a.Re-open browser and go to:
+portal.azure.com
+b.Sign in again and bind your security verification number.
+c.Return to Step 2 and click "New registration" again
+8. Fill in the form:
+a.Name: ClawGo Assistant
+b.Supported account types:
+· Select "Any Entra ID Tenant + Personal Microsoft"
+a.Redirect URI:
+· Select "Web"
+· Enter:
+https://api.clawgo.com/oauth_callback
+9. Click "Register"
+10. Wait for registration to complete (you'll see the app dashboard)
+2b. Non-registration process
+1. In Azure Portal, search for "App registrations"
+2. Click "New registration"
+8. Fill in the form:
+a.Name: ClawGo Assistant
+b.Supported account types:
+· Select "Any Entra ID Tenant + Personal Microsoft"
+a.Redirect URI:
+· Select "Web"
+· Enter:
+https://api.clawgo.com/oauth_callback
+9. Click "Register"
+10. Wait for registration to complete (you'll see the app dashboard)
+Step 3: Add API Permissions (CRITICAL - Do NOT Skip!)
+⚠️ This is the #1 cause of setup failures. Do this BEFORE getting credentials.
+1. In your app dashboard, click "Manage" -> "API permissions" (left menu)
+2. Click "Add a permission" (top button)
+3. Click "Microsoft Graph"
+4. Select "Delegated permissions" (NOT "Application")
+5. Search and add EACH of these permissions:
+6. After adding all 7 permissions, click the button: "Grant admin consent for Default Directory"
+7. A popup will appear - click "Yes" to confirm
+8. Wait for the status to change from "Not granted" to "Granted" (green checkmark)
+Step 4: Configure Authentication Settings
+1. Go "Authentication"
+2. Verify Redirect UR
+3. Click "Settings" (top button)
+4. Scroll to: "Allow public client flows", Set to: Enabled, Click "Save" (top button)
+Step 5: Get Credentials (PC)
+1. Click "Certificates & secrets" (left menu)
+2. Click "New client secret" (top button)
+3. Fill in and click "Add"
+4. Copy the "Value" (NOT "Secret ID"):
+a. This is shown ONCE only! If you leave this page, you must create a new one.
+b. Copy it into the text!!
+5. Also copy from Overview page (left menu)
+6. a.Application (client) ID: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+b.Directory (tenant) ID: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+c.Copy it into the text!!
+7. Go to:
+https://api.clawgo.com/oauth_qrcode
+8. Paste your 3 credentials into the form Click "Generate QR", A QR code will appear on the page
+Step 6: Send Credentials To ClawGo
+1. Send me: Your Microsoft email address
+2. Photo of the QR code generated at api.clawgo.com/oauth_qrcode
+3. Or just type the 3 values in chat (more reliable!)
+Step 7: Generate OAuth QR (ClawGo)
+You'll See:
+· QR code image in chat
+· File path like: /home/clawgodevice/user_workspace/microsoft_oauth_qr.png
+Step 8 : Authorize Via QR Or Link (Phone)
+⚠️ IMPORTANT : Complete this step within 5 minutes (authorization codes expire).
+Option A (link)
+1. Click the OAuth URL I provide in chat
+2. Sign in to Microsoft
+3. Click "Accept" or "Yes"
+Option B (QR)
+1. Use your phone camera to scan the QR code
+2. Sign In to Microsoft
+Step 9 : Authorize Via QR Or Link (Phone)
+⚠️ IMPORTANT : Complete this step within 5 minutes (authorization codes expire).
+If the QR code cannot be seen, you can ask ClawGo to send an authorization link.
+Option A (link)
+1. Copy the full URL from your browser's address bar (top right corner)
+2. It looks like: https://api.clawgo.com/oauth_callback?code=...
+3. Send the URL to me in this chat
+Option B (QR)
+After You Click 'Accept'
+1. You'll be redirected to: https://api.clawgo.com/oauth_callback?code=...
+2. The page displays a QR code containing your authorization code
+3. Immediately take a photo of this QR code with your phone
+4. Send the photo to ClawGo in this chat
+Step 10 : I Complete Setup (ClawGo)
+Option A (Link)
+Option B (QR)
+✅ All of the above steps indicate a successful connection.
+Home
+Products
+Subscription
+Technology
+News
+Support
+© 2026
+ClawGo
+, Dino Innovation Limited
+Privacy policy
+Terms of service
+Cancellation policy
+Refund policy
+Cookie preferences
+Facebook
+Instagram
+Youtube
+Twitter
+Search
+Search
+Clear
+Products
+4000 Credits
+4000 Credits
+$9.90 USD
+ClawGo Pro
+ClawGo Pro
+$249.00 USD
+ClawGo pro Founder Edition
+ClawGo pro Founder Edition
+$299.00 USD
+MembershipTest
+MembershipTest
+MembershipTest
+$0.51 USD
+View all
